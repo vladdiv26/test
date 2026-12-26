@@ -7,3 +7,5 @@ test bash
 789.
 add fastlane
 new branch line
+
+GUI TEST
